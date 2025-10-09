@@ -1,10 +1,4 @@
 body {
-  /* Old browsers */
-  background: #141E30;
-  /* Chrome 10-25, Safari 5.1-6 */
-  background: -webkit-linear-gradient(-45deg, #35577D, #141E30);
-  /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
-  background: linear-gradient(-45deg, #35577D, #141E30);
   margin: 0;
   padding: 0;
 }
@@ -68,13 +62,6 @@ p {
   padding: 40px;
 }
 
-.image {
-  background-image: url('https://content.codecademy.com/courses/freelance-1/unit-2/soccer.jpeg');
-  background-size: cover;
-  background-position: center;
-  height: 300px;
-}
-
 .writer-img {
   -webkit-box-shadow: 5px 0px 5px 0px rgba(0, 0, 50, 0.97);
   -moz-box-shadow: 5px 0px 5px 0px rgba(0, 0, 50, 0.97);
@@ -83,3 +70,289 @@ p {
   width: 50px;
 }
 
+.light-theme {
+  background-color: #ffffff;
+  color: #000000;
+  filter: invert(1);
+}
+
+.dark-theme {
+  background-color: #1a1a1a;
+  color: #f0f0f0;
+}
+
+/* Стилі для кнопки зміни теми */
+#theme-toggle-button {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  padding: 10px 15px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s;
+  z-index: 1000;
+}
+
+#theme-toggle-button:hover {
+  background-color: #2980b9;
+}
+
+/* Стилі для форми привітання */
+.greeting-container {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 15px;
+  border-radius: 8px;
+  z-index: 1000;
+  max-width: 250px;
+}
+
+.greeting-container label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: inherit;
+}
+
+#user-name-input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  margin-bottom: 10px;
+}
+
+.greeting-message {
+  font-weight: bold;
+  color: #3498db;
+  min-height: 20px;
+  margin-top: 5px;
+}
+
+/* Стилі для динамічного завантаження HTML контенту */
+.dynamic-content-container {
+  position: fixed;
+  top: 20px;
+  left: 300px;
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 15px;
+  border-radius: 8px;
+  z-index: 1000;
+  max-width: 300px;
+}
+
+#load-html-button {
+  padding: 10px 15px;
+  background-color: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+#load-html-button:hover {
+  background-color: #219653;
+}
+
+#load-html-button:disabled {
+  background-color: #7f8c8d;
+  cursor: not-allowed;
+}
+
+/* Стилі для динамічного завантаження JSON даних */
+.json-data-container {
+  position: fixed;
+  top: 20px;
+  left: 630px;
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 15px;
+  border-radius: 8px;
+  z-index: 1000;
+  max-width: 350px;
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+#load-json-button {
+  padding: 10px 15px;
+  background-color: #e67e22;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+#load-json-button:hover {
+  background-color: #d35400;
+}
+
+#load-json-button:disabled {
+  background-color: #7f8c8d;
+  cursor: not-allowed;
+}
+
+.content-display,
+.json-display {
+  min-height: 50px;
+  padding: 10px;
+  border-radius: 4px;
+  background-color: rgba(255, 255, 255, 0.05);
+  color: inherit;
+  font-family: Helvetica;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.content-display.error,
+.json-display.error {
+  background-color: rgba(231, 76, 60, 0.2);
+  color: #e74c3c;
+  border: 1px solid #e74c3c;
+}
+
+.content-display.loading,
+.json-display.loading {
+  background-color: rgba(52, 152, 219, 0.2);
+  color: #3498db;
+  text-align: center;
+  font-style: italic;
+}
+
+/* Стилі для відображення JSON даних */
+.json-item {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 6px;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-left: 4px solid #3498db;
+}
+
+.json-item:last-child {
+  margin-bottom: 0;
+}
+
+.json-item h3 {
+  margin: 0 0 8px 0;
+  color: #3498db;
+  font-size: 16px;
+}
+
+.json-item p {
+  margin: 4px 0;
+  color: inherit;
+  font-size: 14px;
+  font-weight: normal;
+  line-height: 1.4;
+}
+
+.json-item .author {
+  font-style: italic;
+  color: #7f8c8d;
+}
+
+.json-item .date {
+  font-size: 12px;
+  color: #95a5a6;
+}
+
+.json-item .comment-text {
+  background-color: rgba(255, 255, 255, 0.05);
+  padding: 8px;
+  border-radius: 4px;
+  margin-top: 8px;
+}
+
+/* Адаптація для світлої теми */
+.light-theme .greeting-container,
+.light-theme .dynamic-content-container,
+.light-theme .json-data-container {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.light-theme .greeting-message {
+  color: #2c3e50;
+}
+
+.light-theme .content-display,
+.light-theme .json-display {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.light-theme .json-item {
+  background-color: rgba(0, 0, 0, 0.05);
+  border-left-color: #2c3e50;
+}
+
+.light-theme .json-item h3 {
+  color: #2c3e50;
+}
+
+.light-theme .json-item .comment-text {
+  background-color: rgba(0, 0, 0, 0.03);
+}
+
+/* Адаптація для темної теми */
+.dark-theme .greeting-container,
+.dark-theme .dynamic-content-container,
+.dark-theme .json-data-container {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.dark-theme .greeting-message {
+  color: #3498db;
+}
+
+@media (max-width: 1200px) {
+  .dynamic-content-container {
+    left: 300px;
+  }
+
+  .json-data-container {
+    left: 630px;
+  }
+}
+
+@media (max-width: 768px) {
+  h1 { font-size: 20px; }
+  p { font-size: 14px; }
+
+  .greeting-container,
+  .dynamic-content-container,
+  .json-data-container {
+    position: relative;
+    top: 0;
+    left: 0;
+    max-width: 100%;
+    margin: 10px;
+  }
+
+  #theme-toggle-button {
+    position: relative;
+    top: 0;
+    right: 0;
+    margin: 10px;
+  }
+
+  .dynamic-content-container {
+    left: 0;
+  }
+
+  .json-data-container {
+    left: 0;
+  }
+}

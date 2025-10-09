@@ -3,13 +3,33 @@
 
 <head>
   <title>The Rise of Soccer in The US</title>
-  <link href='style.css' rel='stylesheet'>
-  <link href='style-library.css' rel='stylesheet'>
+  <link href='LAB2...css' rel='stylesheet'>
 </head>
 
-<body>
+<body class="dark-theme">
+  <button id="theme-toggle-button">Змінити тему</button>
+
+  <!-- Форма для введення імені -->
+  <div class="greeting-container">
+    <label for="user-name-input">Введіть ваше ім'я:</label>
+    <input type="text" id="user-name-input" placeholder="Ваше ім'я">
+    <div id="greeting-message" class="greeting-message"></div>
+  </div>
+
+  <!-- Кнопка та контейнер для динамічного завантаження HTML контенту -->
+  <div class="dynamic-content-container">
+    <button id="load-html-button">Завантажити HTML</button>
+    <div id="html-content-display" class="content-display"></div>
+  </div>
+
+  <!-- Кнопка та контейнер для динамічного завантаження JSON даних -->
+  <div class="json-data-container">
+    <button id="load-json-button">Завантажити JSON</button>
+    <div id="json-content-display" class="json-display"></div>
+  </div>
+
   <div class='content'>
-    <img src='img_writer-avatar.jpg' class='writer-img'>
+    <img src='htmlcss1-img_writer-avatar.jpg' class='writer-img'>
     <h3 class='byline'>Article By: Jane Dover</h3>
     <h1>How the Rise of Soccer in the US Is Changing the Face of Youth Sports</h1>
     <h2>The focus on soccer in youth sports programs is exploding nation-wide</h2>
@@ -23,6 +43,8 @@
   <div class='image'>
     <p class='caption'>The local semi- pro soccer team in Seattle, WA plays an international friendly</p>
   </div>
+
+  <script src='button.js'></script>
 </body>
 
 </html>
